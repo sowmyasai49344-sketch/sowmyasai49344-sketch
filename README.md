@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there! 👋 I'm Sowmya
 
-<!--
-**sowmyasai49344-sketch/sowmyasai49344-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+## About Me
+- 🌱 Currently learning Java, HTML, CSS and JavaScript.
+- 💻 Interested in software development.
+- 🚀 Building projects and improving my coding skills.
+- 🎯 Interested in hackathons and internships.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Java
+- HTML
+- CSS
+- JavaScript
+- Python (Beginner)
+
+## My Project
+
+### Student Attendance Tracker
+
+A web application to manage student attendance.
+
+- [View Source Code](https://github.com/sowmyasai49344-sketch/student-attendance-tracker)
+- [View Live Website](https://sowmyasai49344-sketch.github.io/student-attendance-tracker/)
